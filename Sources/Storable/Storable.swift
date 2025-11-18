@@ -7,5 +7,11 @@
 ///     #stringify(x + y)
 ///
 /// produces a tuple `(x + y, "x + y")`.
-@freestanding(expression)
-public macro stringify<T>(_ value: T) -> (T, String) = #externalMacro(module: "StorableMacros", type: "StringifyMacro")
+///
+
+@attached(accessor, names: arbitrary)
+@attached(peer, names: arbitrary)
+public macro Storable() = #externalMacro(
+    module: "StorableMacros",
+    type: "StorableMacro"
+)

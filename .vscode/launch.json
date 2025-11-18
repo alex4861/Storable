@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Storable}",
+            "name": "Debug StorableClient",
+            "program": "${workspaceFolder:Storable}/.build/debug/StorableClient",
+            "preLaunchTask": "swift: Build Debug StorableClient"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Storable}",
+            "name": "Release StorableClient",
+            "program": "${workspaceFolder:Storable}/.build/release/StorableClient",
+            "preLaunchTask": "swift: Build Release StorableClient"
+        }
+    ]
+}
