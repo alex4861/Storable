@@ -154,7 +154,7 @@ If any condition fails, it emits a compile-time error.
 Add the package to your Package.swift:
 
 ```swift
-.package(url: "https://github.com/alex4861/Vapor-Storable.git", from: "1.0.0")
+.package(url: "https://github.com/alex4861/Storable.git", from: "1.0.0")
 ```
 
 Then add it to your backend target:
